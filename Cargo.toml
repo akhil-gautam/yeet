@@ -1,0 +1,25 @@
+[package]
+name = "yeet"
+version = "0.1.0"
+edition = "2024"
+description = "Yeet your bytes: a block-parallel archiver that uses every CPU core"
+
+[workspace]
+members = ["gui"]
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+jwalk = "0.8"
+libc = "0.2"
+lz4_flex = "0.11"
+rayon = "1"
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+zstd = "0.13"
+zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs", "deflate64", "zstd"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
