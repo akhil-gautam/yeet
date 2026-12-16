@@ -93,3 +93,7 @@ footer   index_offset | index_comp_len | index_raw_len | "TEEY\x01END"
 - Unix only. No xattrs, ACLs, hard links or sparse files yet.
 - Encrypted zips aren't supported.
 - The desktop app is macOS only.
+
+## License
+
+[MIT](LICENSE)

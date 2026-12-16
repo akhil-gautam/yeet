@@ -2,6 +2,7 @@
 name = "yeet-gui"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 description = "Desktop app for yeet, built with GPUI"
 
 [[bin]]
